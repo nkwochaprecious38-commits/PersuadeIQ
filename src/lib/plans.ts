@@ -1,4 +1,4 @@
-// Prices are inferred from the Selar link slugs (47plan/57plan/97plan). Confirm before launch.
+// Prices ($47 / $57 / $97) confirmed by the owner.
 export type Plan = { id: "trial" | "starter" | "growth" | "scale"; name: string; price: number | null; credits: number; blurb: string; features: string[]; link?: string; popular?: boolean };
 export const PLANS: Plan[] = [
   { id: "trial", name: "Free trial", price: 0, credits: 15, blurb: "Try scoring and optimizing on your own copy for 14 days.", features: ["15 credits over 14 days", "Score and rank content", "Optimize with AI rewrites", "1 brand-rule set"] },

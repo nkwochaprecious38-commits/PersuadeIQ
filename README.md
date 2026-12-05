@@ -19,7 +19,7 @@ Next.js 14 · TypeScript · Tailwind · Supabase · Gemini. Scores marketing mes
 | `NEXT_PUBLIC_SITE_URL` | yes | |
 
 ## Payments (how it works, and what is not automatic)
-Pricing uses your three Selar links. Prices ($47/$57/$97) are **inferred from the link names**; confirm them in `src/lib/plans.ts`. A redirect is never treated as payment. Plans activate only through `POST /api/webhooks/payment` with header `x-webhook-secret`, body `{email, plan, reference}`. Selar does not call this endpoint by itself: use a verified relay or call it yourself after confirming the payment in Selar. Without the two env vars it refuses every request.
+Pricing uses your three Selar links. Prices ($47/$57/$97) are confirmed by the owner; edit them in `src/lib/plans.ts`. A redirect is never treated as payment. Plans activate only through `POST /api/webhooks/payment` with header `x-webhook-secret`, body `{email, plan, reference}`. Selar does not call this endpoint by itself: use a verified relay or call it yourself after confirming the payment in Selar. Without the two env vars it refuses every request.
 
 ## What's implemented
 - **Public site (matched to the reference's layout and design language):** home (hero demo, trust/stat strip, problem field, stepper, head-to-head, code demo, how it works, products, industries, pricing, CTA), How it works, MCP, Market Scan, API, Integrations, Model evaluation, 4 solution pages, Pricing + FAQ, About, Contact (stores to DB), Security, Roadmap, Blog, Events, Case studies, Life at, Corporate responsibility, 6 legal pages, cookie policy; dropdown nav, mobile menu, 5-column footer.
