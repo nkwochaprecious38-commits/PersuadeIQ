@@ -25,6 +25,8 @@ Pricing uses your three Selar links. Prices ($47/$57/$97) are confirmed by the o
 - **Public site (matched to the reference's layout and design language):** home (hero demo, trust/stat strip, problem field, stepper, head-to-head, code demo, how it works, products, industries, pricing, CTA), How it works, MCP, Market Scan, API, Integrations, Model evaluation, 4 solution pages, Pricing + FAQ, About, Contact (stores to DB), Security, Roadmap, Blog, Events, Case studies, Life at, Corporate responsibility, 6 legal pages, cookie policy; dropdown nav, mobile menu, 5-column footer.
 - **Auth:** sign up, log in, log out, forgot/reset password, protected `/dashboard`, session refresh in middleware. Tested end-to-end in a browser against the live Supabase project.
 - **App:** overview, score & optimize, library, Market Scan (paste/upload, up to 100/500 assets by plan), brand rules, usage/credits, billing, notifications, settings.
+- **Evaluator:** `/dashboard/evaluate` scores your own A/B tests and reports top-1 accuracy, chance level and rank correlation (browser-only, unit-tested).
+- **Page depth:** product, solution, security, roadmap and model-evaluation pages now follow the reference's section structure (6-9 sections plus FAQ) with original, truthful copy.
 - **Scoring:** deterministic rule-based engine (`src/lib/scoring.ts`), unit-tested. It is a transparent heuristic, **not** a model trained on campaign outcomes; "lift" is a relative estimate only.
 
 ## Known gaps (not hidden)

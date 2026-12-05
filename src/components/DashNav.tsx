@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link"; import { usePathname, useRouter } from "next/navigation";
 import { supabaseBrowser } from "@/lib/supabase/client";
-const items: [string, string][] = [["Overview", "/dashboard"], ["Score & optimize", "/dashboard/score"], ["Library", "/dashboard/library"], ["Market Scan", "/dashboard/scan"], ["Brand rules", "/dashboard/brand-rules"], ["Usage", "/dashboard/usage"], ["Billing", "/dashboard/billing"], ["Settings", "/dashboard/settings"]];
+const items: [string, string][] = [["Overview", "/dashboard"], ["Score & optimize", "/dashboard/score"], ["Library", "/dashboard/library"], ["Market Scan", "/dashboard/scan"], ["Evaluate", "/dashboard/evaluate"], ["Brand rules", "/dashboard/brand-rules"], ["Usage", "/dashboard/usage"], ["Billing", "/dashboard/billing"], ["Settings", "/dashboard/settings"]];
 export function DashNav({ unread }: { unread: number }) {
   const p = usePathname(); const router = useRouter();
   async function out() { await supabaseBrowser().auth.signOut(); router.push("/"); router.refresh(); }
