@@ -5,6 +5,10 @@ const DOCS: Record<string, [string, string[][]]> = {
   "mcp-terms": ["MCP terms", [["Status", "The MCP connector is not yet released. These terms will apply when it is."]]],
   "api-terms": ["API terms", [["Status", "External API access is not yet released. These terms will apply when it is."]]],
   "refund-policy": ["Refund policy", [["Payments", "Payments are processed by Selar. Contact us within 7 days of purchase if you have a problem and we will review it."]]],
+  "market-scan-terms": ["Market Scan terms", [["Scope", "Market Scan scores the messages you upload and stores the results in your account."], ["Your content", "You confirm you have the right to submit the content. Do not upload personal data of your customers."], ["Limits", "Scans are limited by your plan (100 or 500 messages) and consume 1 credit per message."]]],
+  "mcp-privacy-policy": ["MCP privacy policy", [["Status", "The MCP connector is not yet released. When it is, messages sent through it will follow the main privacy policy."]]],
+  "mcp-refund-policy": ["MCP refund policy", [["Status", "The MCP connector is not yet released and is not sold separately."]]],
+  "api-refund-policy": ["API refund policy", [["Status", "External API access is not yet released and is not sold separately."]]],
   "sub-processors": ["Sub-processors", [["Supabase", "Authentication and database hosting."], ["Google (Gemini API)", "AI rewriting."], ["Selar", "Payment processing."], ["Vercel", "Application hosting."]]],
 };
 export function generateStaticParams() { return Object.keys(DOCS).map((slug) => ({ slug })); }

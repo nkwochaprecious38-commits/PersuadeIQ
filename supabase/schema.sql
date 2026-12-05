@@ -80,3 +80,10 @@ begin
 end $$;
 drop trigger if exists piq_on_auth_user_created on auth.users;
 create trigger piq_on_auth_user_created after insert on auth.users for each row execute function public.piq_handle_new_user();
+
+-- Explicit privileges (this project does not grant them by default). RLS still limits rows.
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on public.piq_profiles, public.piq_brand_rules, public.piq_assets, public.piq_scans, public.piq_scan_items, public.piq_notifications to authenticated;
+grant select on public.piq_subscriptions to authenticated;
+grant select, insert on public.piq_usage_events to authenticated;
+grant insert on public.piq_contact_messages to anon, authenticated;

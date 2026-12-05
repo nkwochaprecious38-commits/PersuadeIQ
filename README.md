@@ -30,6 +30,6 @@ Pricing uses your three Selar links. Prices ($47/$57/$97) are **inferred from th
 ## Known gaps (not hidden)
 - Reference stats (+40.9% lift, $4.25B, 17.5M tests), customer logos and testimonials belong to the reference company and are **not** reproduced; placeholders are labelled.
 - MCP connector, external API keys, integrations: pages describe them as roadmap; not built.
-- Reference pages not recreated: hosted docs library, portal login, market-scan terms/GDPR sub-processor sub-pages beyond the starter legal text. Legal text is starter copy needing legal review.
+- Reference pages: all nav, solutions, product and legal destinations now exist (incl. market-scan, MCP and API legal pages, blog with 3 articles). Not recreated: the hosted docs library and customer portal. Legal text is starter copy needing legal review.
 - Reference uses scroll-pinned animated sections; ours uses a click-through stepper (home is roughly half the reference's scroll length).
 - DB-backed workflows and AI rewrites require step 3 and `GEMINI_API_KEY`, and have not been exercised against a live DB/Gemini yet.

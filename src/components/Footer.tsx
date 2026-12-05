@@ -5,7 +5,7 @@ const COLS: [string, [string, string][]][] = [
   ["Solutions", [["Financial services", "/solutions/financial-services"], ["Retail", "/solutions/retail"], ["Travel & hospitality", "/solutions/travel-hospitality"], ["Telecom", "/solutions/telecom"]]],
   ["Resources", [["Blog", "/articles"], ["Roadmap", "/roadmap"], ["Customer stories & reports", "/resource-library/case-studies"], ["Events", "/events"], ["Compliance & security", "/security"]]],
   ["Company", [["About", "/about"], ["Life at PersuadeIQ", "/company/life-at-persuadeiq"], ["Corporate responsibility", "/company/corporate-responsibility"], ["Contact", "/contact"], ["Log in", "/login"]]],
-  ["Legal", [["Privacy policy", "/legal/privacy-policy"], ["Terms of service", "/legal/terms-of-service"], ["MCP terms", "/legal/mcp-terms"], ["API terms", "/legal/api-terms"], ["Refund policy", "/legal/refund-policy"], ["Sub-processors", "/legal/sub-processors"], ["Cookie policy", "/cookie-policy"]]],
+  ["Legal", [["Privacy policy", "/legal/privacy-policy"], ["Terms of service", "/legal/terms-of-service"], ["MCP terms", "/legal/mcp-terms"], ["API terms", "/legal/api-terms"], ["Refund policy", "/legal/refund-policy"], ["Market Scan terms", "/legal/market-scan-terms"], ["MCP privacy", "/legal/mcp-privacy-policy"], ["Sub-processors", "/legal/sub-processors"], ["Cookie policy", "/cookie-policy"]]],
 ];
 export function Footer() {
   return (
