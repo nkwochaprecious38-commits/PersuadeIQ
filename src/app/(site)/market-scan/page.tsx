@@ -1,0 +1,5 @@
+import { Page } from "@/components/PageKit"; import { ScanTable } from "@/components/mocks";
+export const metadata = { title: "Market Scan · PersuadeIQ" };
+export default function P() { return <Page hero={{ eyebrow: "Market Scan", title: "Find out which of your content is", accent: "losing.", sub: "Upload your live messages. Get every one scored, ranked weakest first and ready to optimize.", cta: { label: "Start free trial", href: "/signup" }, aside: <ScanTable /> }} blocks={[
+  { eyebrow: "What you get", title: "A plan, not a report.", cols: 3, cards: [{ t: "Every asset scored", d: "Email, web, push, SMS and social, in one run." }, { t: "Ranked", d: "Weakest first with the main reason each is weak." }, { t: "Optimize from the list", d: "Take any weak message straight to a rewrite." }] },
+  { eyebrow: "How it runs", title: "Bring a file, get a ranking.", panel: true, cols: 3, cards: [{ t: "1. Paste or upload", d: "One message per line, with an optional channel prefix. .txt or .csv." }, { t: "2. Scan", d: "Costs 1 credit per message. Growth scans up to 100, Scale up to 500." }, { t: "3. Act", d: "Open the ranked results and fix the weakest first." }] }]} />; }

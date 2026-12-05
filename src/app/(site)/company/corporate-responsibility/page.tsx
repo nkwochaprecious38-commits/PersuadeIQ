@@ -1,0 +1,3 @@
+import { Page } from "@/components/PageKit";
+export const metadata = { title: "Corporate responsibility · PersuadeIQ" };
+export default function P() { return <Page hero={{ eyebrow: "Company", title: "Corporate", accent: "responsibility.", sub: "Persuasion should help people decide, not trick them.", cta: null }} blocks={[{ eyebrow: "Principles", title: "What we commit to.", cols: 3, cards: [{ t: "No deception", d: "Our checks flag misleading claims and false urgency." }, { t: "Privacy", d: "Your content is not sold or shared." }, { t: "Transparency", d: "We say what the product can’t do." }] }]} cta={false} />; }

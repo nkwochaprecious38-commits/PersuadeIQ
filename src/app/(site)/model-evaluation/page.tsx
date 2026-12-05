@@ -1,0 +1,6 @@
+import { Page } from "@/components/PageKit";
+export const metadata = { title: "Model evaluation · PersuadeIQ" };
+export default function P() { return <Page hero={{ eyebrow: "Model evaluation", title: "How we judge", accent: "our own scoring.", sub: "We’d rather show our method and limits than quote numbers we can’t back up." }} blocks={[
+  { eyebrow: "What it is", title: "A transparent, rule-based scorer.", body: "PersuadeIQ scores text against explicit rules across emotion, narrative, structure, tone, call to action and offer clarity. It is not trained on your campaign outcomes." },
+  { eyebrow: "What we test", title: "Properties we can verify.", cols: 3, cards: [{ t: "Repeatability", d: "Identical input must return an identical score. Verified by unit tests." }, { t: "Explainability", d: "Every point is attributed to a named driver." }, { t: "Brand safety", d: "Banned and required terms and length limits are checked on rewrites." }] },
+  { eyebrow: "Limits", title: "What a score does not tell you.", body: "A score is a relative estimate between versions. It does not forecast real conversion rates. Always A/B test what you launch. We will publish measured results once we have customer data we are permitted to share." }]} />; }

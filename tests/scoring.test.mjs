@@ -1,0 +1,10 @@
+import { scoreText, checkBrand } from "../src/lib/scoring.ts";
+import assert from "node:assert/strict";
+const a = "Hello there. Your closet is calling. Complete your order now.";
+const b = "Kat, your picks are still in your bag, and they ship free over $50. Check out today.";
+assert.deepEqual(scoreText(a), scoreText(a), "deterministic");
+assert.ok(scoreText(b).score > scoreText(a).score, "benefit-first beats generic");
+assert.equal(scoreText("").score, 0);
+assert.ok(scoreText(a).issues.some((i) => /Generic/.test(i)));
+assert.deepEqual(checkBrand("cheap deal", { banned: ["cheap"], required: ["save"], maxWords: 1 }).length, 3);
+console.log("scoring tests passed:", scoreText(a).score, "->", scoreText(b).score);

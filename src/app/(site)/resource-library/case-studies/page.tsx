@@ -1,0 +1,3 @@
+import { Page } from "@/components/PageKit";
+export const metadata = { title: "Customer stories & reports · PersuadeIQ" };
+export default function P() { return <Page hero={{ eyebrow: "Customer stories & reports", title: "Customer results,", accent: "when we have them.", sub: "We only publish named results with permission. None are published yet.", cta: null }} blocks={[{ eyebrow: "Policy", title: "How we’ll publish.", cols: 3, cards: [{ t: "With permission", d: "Named stories only with written consent." }, { t: "Measured", d: "Each result states its control and method." }, { t: "No exaggeration", d: "Results vary and are never guaranteed." }] }]} />; }

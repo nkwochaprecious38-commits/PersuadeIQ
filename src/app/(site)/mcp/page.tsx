@@ -1,0 +1,5 @@
+import { Page } from "@/components/PageKit"; import { Chat, Bubble, Pill } from "@/components/mocks";
+export const metadata = { title: "PersuadeIQ MCP" };
+export default function P() { return <Page hero={{ eyebrow: "PersuadeIQ MCP", title: "See the response", accent: "while you write.", sub: "Bring scoring, ranking and rewriting into the AI assistant you already use. Status: in development; the web workspace is live today.", aside: <Chat><Bubble me>Score this cart reminder email.</Bubble><Bubble>Score <Pill tone="green">78/100</Pill> · CTA “Learn more” is holding it back.</Bubble></Chat> }} blocks={[
+  { eyebrow: "What you get", title: "Three things, inside your chat.", cards: [{ t: "Know before you send", d: "A score and the words moving it." }, { t: "Get stronger versions", d: "Ranked alternatives, on demand." }, { t: "Stay on brand", d: "Your brand rules apply to every rewrite." }] },
+  { eyebrow: "Availability", title: "Honest status.", body: "The MCP connector is on our roadmap. Everything it will do (score, rank, optimize) already works in the PersuadeIQ workspace and the /api/score endpoint. Join the trial and you’ll be first to know." }]} />; }
